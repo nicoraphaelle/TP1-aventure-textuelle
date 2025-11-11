@@ -1,0 +1,74 @@
+*{
+  text-align: center;
+  position: relative;
+  font-size: 30px;
+  
+  color:rgb(78, 94, 110);
+}
+body {
+  background-color:rgb(233, 206, 183);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0 2em;
+  padding-bottom: 1em;
+  
+}
+.sunset{
+  background-color: rgb(252, 76, 76);
+}
+.gran{
+  color: rgb(33, 85, 31);
+
+}
+.puca{
+  color: rgb(163, 63, 121);
+  
+}
+.mother{
+  color: rgb(143, 50, 27);
+  
+}
+.motherspirit{
+  color: rgb(145, 31, 31);
+  
+}
+.amadan{
+  color: rgb(107, 61, 138);
+  
+}
+.prayer{
+  color:rgb(85, 148, 148);
+}
+
+p, h1, h2, a, img {
+  max-width: 400px;
+  opacity: 80%;
+}
+
+p:hover, h1:hover, h2:hover, a:hover, img:hover {
+  opacity: 100%;
+}
+
+a:hover {
+  color: black;
+}
+
+.averia-libre-bold {
+  font-family: "Averia Libre", system-ui;
+  font-weight: 700;
+  font-style: normal;
+  color:rgb(85, 148, 148);
+  font-size:50px;
+}
+#frontcontent{
+font-size:50px;
+h1{
+  font-size:100px;
+  color:rgb(85, 148, 148);
+
+}
+}
+}

@@ -1,0 +1,481 @@
+_index
+<a href="intro.html">traverse le pont</a>
+<a href="credits.html">tirer le rideau</a>
+
+_intro
+<p>tu es arrivé sur l'île parce que le voile y est mince — ta mère disait toujours que c'était l'endroit parfait pour passer de l'autre côté.</p>
+<p>Quand tu étais petit, elle t'y emmenait souvent. Tu jouais dans les bois pendant qu'elle construisait des autels, méditait, et arpentait les sentiers pendant des heures. Elle te ramenait toujours de l'autre côté du pont avant le coucher du soleil, avant que les esprits ne se dispersent.</p>
+<p>Elle ne t'a jamais dit exactement ce qu'elle cherchait, et peu à peu tu t'es lassé des bois. Elle, elle continuait, s'éloignant de plus en plus longtemps jusqu'au jour où elle ne revint pas.</p>
+<p>La plupart de la communauté pense qu'elle est partie de son plein gré, certains croient que les esprits de l'île l'ont consommée. Toi, tu ne sais pas quoi en penser, mais si tu peux la retrouver quelque part, c'est sûrement ici que ce sera.</p>
+
+<a href="firstchoice.html">respire profondément, et entre dans les bois</a>
+
+_first choice
+tu n'as que peu de temps pour te préparer avant le coucher du soleil, où vas-tu ?
+
+_second choice
+<h1>le soleil commence à baisser,</h1>
+<h1>tu peux explorer encore un endroit avant de te diriger vers la porte au coucher du soleil</h1>
+<p>où vas-tu ?</p>
+
+_choices
+au bord de l'eau
+au cercle du feu
+à la porte des esprits
+à l'arbre du puca
+
+_water description
+<p>ça fait des années, mais tout semble pareil. L'eau clapote contre le rivage, les pierres gardent leur vigile silencieux.</p>
+<p>le temps ne semble pas s'écouler sur cette île comme ailleurs.</p>
+
+_fire description
+<p>tu te demandes qui a été la dernière personne à allumer un feu ici, et ce qui lui est arrivé.</p>
+
+_portal description (day)
+<p>la porte semble tout à fait ordinaire, elle ne trahit aucun secret.</p>
+
+_basics
+souviens-toi
+construis un autel
+poursuis ton chemin
+
+tendre la main de l’autre côté 
+
+
+
+
+
+_remember
+
+_remember out
+reviens au présent
+
+_postmemory
+(water) <p>tu ouvres les yeux et le passé s'efface.</p>
+(fire) <p>tu ouvres les yeux et le passé est emporté. cendres aux cendres, poussière à la poussière</p>
+(portal) <p>qui est Aoife ?</p>
+
+_memory (water)
+<p>tu fermes les yeux et attends que ton cœur ralentisse</p>
+<p>tu as quatorze ans, et tu es meurtri</p>
+<p>ta mère presse de la glace contre ton œil noirci</p>
+<p>toutes ces bagarres ne te font pas de bien, ma chérie</p>
+<p>ce n'est pas de ma faute s'ils racontaient des bêtises</p>
+<p>peut-être qu'ils en racontaient, les gens font ça.</p>
+<p>elle soupire.</p>
+<p>je suppose que je ne peux pas t'arrêter. je ne suis pas vraiment la mieux placée pour parler, de toute façon. quand j'étais à ton âge, je me mettais dans tellement d'embrouilles que ta grand-mère m'appelait 'diablotine'. elle criait depuis le porche quand elle voulait que je rentre pour le dîner.</p>
+<p>je ne pense pas qu'elle s'attendait à ce que ça dure, mais on s'y est un peu habituées. elle secoue ses longs cheveux et hausse les épaules. je reviendrais probablement si j'entendais ça, même maintenant.</p>
+
+_memory(fire)
+<p>tu fermes les yeux et attends que ton cœur ralentisse</p>
+<p>les bagues de ta grand-mère scintillent à la lueur du feu. Il fait à peine jour, mais tu as une longue journée de voyage devant toi. tu la regardes travailler avec adresse, versant deux tasses de thé de la bouilloire qui tangue.</p>
+<p>elle te passe une tasse, puis s'installe à côté de toi et pose sa main usée sur ton épaule</p>
+<p class="gran">maintenant, je sais qu'aujourd'hui il est à la mode de dire que les esprits n'existent pas, mais si tu pars là-bas, il y a quelques choses que tu devrais savoir.</p>
+<p class="gran">d'abord, sois poli. les fées ne sont pas toutes mauvaises, mais elles peuvent être très piquantes et si tu ne les respectes pas, tu le regretteras. elles sont un peu comme les anciens, à leur manière.</p>
+<p>*elle fait un clin d'œil*</p>
+<p class="gran">ensuite, tiens tes promesses, et assure-toi qu'elles tiennent les leurs. elles adorent les échappatoires, alors prends-les au mot mais ne crois pas tout ce que tu entends.</p>
+<p class="gran">et enfin — et c'est important, beaucoup l'oublient. ne leur révèle jamais ton vrai nom — les noms ont un grand pouvoir et une fois qu'elles l'ont, elles peuvent s'insinuer à l'intérieur.</p>
+<p>elle soupire et se tourne vers toi,</p>
+<p class="gran">et quoi qu'il arrive, reviens. je ne perdrai plus d'enfants.</p>
+<p>vous vous serrez fort dans les bras. elle retourne vers le feu pendant que tu glisses dans l'aube bleue.</p>
+
+_memory(portal)
+_portal_remember1
+    <p>tu fermes les yeux et attends que ton cœur ralentisse</p>
+    <p>tu es petit à nouveau, peut-être huit ans. tu es perché sur une branche, à regarder au loin</p>
+    <p>ta mère est accroupie devant la porte, murmurant quelque chose. quelque chose te dit que t’es pas censé être là, pas censé voir ça.</p>
+    <p>mais t’es trop curieux pour t’arrêter. tu t’avances un peu plus sur la branche, essayant d’entendre ses mots. quels secrets pourrait-elle bien te cacher, de toute façon ?</p>
+    <p>ta mère pleure. tu ne l’avais pas vu avant, mais maintenant oui. des traînées brillantes coupent la saleté sur ses joues.</p>
+    <p> tu n’arrives toujours pas à bien l’entendre,</p>
+    <a href="../portal_1/portal_remember2.html">essaie de te rapprocher</a>
+
+
+_portal_remember2
+    <p>tu t’avances un peu plus hors des bois. enfin, tu peux distinguer quelque chose </p>
+    <p>...Aoife</p>
+    <p>c’est pas un nom que t’as déjà entendu</p>
+    <a href="../portal_1/portal_remember3.html">essaie de te rapprocher</a>
+
+
+_portal_remember3
+    <p>soudain, la branche craque sous toi et tu tombes. ta mère crie ton nom.</p>
+    <p>puis, plus rien.</p>
+    <a href="../portal_1/portal_postmemory1.html">reviens au présent</a>
+
+_shrine
+
+_shrine (if 1st)
+<p>tu n'as pas construit d'autel depuis des années, pas depuis la disparition de ta mère.</p>
+<p>ça te semble étrange, mais tu as besoin de toute l'aide possible.</p>
+
+_shrine (all)
+<p>tu fouilles dans la zone, rassemblant les matériaux, puis tu t'agenouilles avec ton paquet et te mets au travail.</p>
+<p>une fois le dernier élément en place, ça n'a même pas l'air si mal.</p>
+<p>installé devant la terre, tu répètes une prière que ta mère t'avait enseignée quand tu étais petit,</p>
+<p class="prayer">tu demandes de la protection à tes ancêtres</p> 
+
+(fire alt; protection)
+lève-toi
+
+_postshrine
+tu te dépoussières les mains, remerciant silencieusement tes ancêtres pour leur aide
+
+_portal_puca
+<p>tu ouvres la bouche, sans savoir quoi dire.</p>
+<p>avant que tu puisses trouver les mots, un chat noir glisse de derrière la porte</p>
+<p>tu viens souvent ici ?</p>
+<p>c'est ton premier chat qui parle, mais bon, tes tantes t'avaient dit que les fées pouvaient prendre la forme d'animaux</p>
+<p>pas vraiment en fait, je suis juste là pour –</p>
+<p>la créature te coupe la parole</p>
+<p>ah je sais pourquoi tu es là, t'as l'air juste comme elle</p>
+<p>le chat se dresse sur ses pattes arrière et bientôt tu vois un chat-homme, plutôt un chat-garçon. le puca s'appuie contre la porte, te lorgnant.</p>
+<p>peut-être que je peux te rendre un service...</p>
+<a href="../portal_1/portal_puca_polite.html">aussi gentil que tu sois, je me débrouille tout seul.</a>
+<a href="../portal_1/portal_puca1.html">quel genre de service ?</a>
+
+_portal_puca1
+<p>bon, c'est vraiment une petite chose. tu vois, c'est mon tour de ramasser notre part de la récolte.</p>
+<p>je n'aime juste pas me salir les mains - </p>
+<p>regarde mes griffes. ce serait tout simplement pas correct</p>
+<p>mais toi, on dirait que t'as déjà ramassé dans un champ - si tu vois ce que je veux dire</p>
+<p>tout ce que t'as à faire, c'est suivre ce chemin, jusqu'au gros arbre partagé. puis, ramasse du sumac et des fleurs sauvages et quelques-uns de ces bâtons duveteux - du blé, je crois qu'ils appellent ça ? - et laisse-les dans le creux pour les petits.</p>
+<p>je suis sûr que ça te posera aucun problème</p>
+<p>il te fait des yeux ?</p>
+<a href="../portal_1/portal_puca_yes.html">d'accord, mais tu me devras un service.</a>
+<a href="../portal_1/portal_puca_rude.html">j'suis pas ta mère, débrouille-toi tout seul.</a>
+
+_portal_puca_polite
+<p>bon, comme tu veux.</p>
+<p>il hausse les épaules, traverse la porte et disparaît.</p>
+<a href="../secondchoice/secondchoice_portal.html">hausse les épaules et continue</a>
+
+_portal_puca_rude
+<p>le puca se redresse et fronce les sourcils, clairement vexé</p>
+<p>y avait pas besoin d'être comme ça. pardon de vouloir aider un inconnu.</p>
+<p>il crache par terre, te lance un regard noir, se retourne et s'en va</p>
+<a href="../secondchoice/secondchoice_pucarude.html">avance</a>
+
+_portal_puca_yes
+<p>bien sûr, ça me fera plaisir.</p>
+<p>pendant que tu le regardes partir, tu vois le ciel s'assombrir.</p>
+<a href="../secondchoice/secondchoice_pucayes.html">avance</a>
+_pucatree
+
+_pucatree1
+<p>tu suis le chemin que t'a indiqué le puca, marchant jusqu'à atteindre un grand arbre au bord de l'eau.</p>
+<p>bien sûr, il y a un petit creux à hauteur des yeux</p>
+<a href="../puca tree/pucatree2.html">ramasse la récolte</a>
+
+_pucatree2
+<p>tu prends ton temps à ramasser asters, tiges de blé et baies de sumac</p>
+<p>quand tu en as assez, tu les disposes dans le creux, essayant de faire une offrande harmonieuse</p>
+<a href="../sunset/sunset_pucagood.html">pars, en espérant le meilleur</a>
+
+_sunset
+<p>le ciel devient rouge au-dessus de toi. c'est maintenant ou jamais</p>
+fait ton chemin vers la porte
+quitte les bois
+
+_NIGHT
+
+_night portal
+<p>la porte brille en rouge contre le ciel qui s'assombrit. l'air à l'intérieur vibre et ondule. juste sous le vent, tu peux entendre une musique faible.</p>
+
+_choices
+appelle ta mère par son nom
+appelle l'esprit ancien
+
+appelle diablotine (alt; wm)
+
+_elderspirit
+
+_1
+<p>la musique s'interrompt brusquement. de longs doigts écartent l'air de la porte comme un rideau, et une silhouette encapuchonnée en sort. elle semble vouloir se donner l'apparence d'un enfant, mais aucun enfant humain n'aurait ces dents-là.</p>
+<p>l’amadan esquisse un large sourire</p>
+<p class="amadan">eh bien, quel bonheur de voir toute la famille réunie. mais, hélas, il te faudra choisir quelqu’un à laisser derrière toi.</p>
+
+<a href="#">qu’entends-tu par toute la famille ?</a>
+<a href="#">je suis venu pour ma mère.</a>
+<a href="#">je ne laisserai personne derrière.</a>
+
+_2
+<p class="amadan">l’amadan écarquille les yeux et pousse un soupir théâtral.</p>
+<p class="amadan">je n’arrive pas à croire qu’elle ne t’en ait jamais parlé ! enfin, j’imagine qu’elle ne te jugeait pas digne de confiance…</p>
+<p class="amadan">je pourrais te le dire, mais ce n’est pas vraiment mon rôle, vois-tu.</p>
+<p class="amadan">bon, d’accord, d’accord ! je vais être généreuse. je suis très magnanime, tu sais.</p>
+<p class="amadan">tu avais une sœur jumelle — mais elle n’a jamais franchi le voile — si tu vois ce que je veux dire, pauvre petite.</p>
+<p class="amadan">j’étais parfaitement heureuse de m’occuper d’elle, mais ta mère n’a pas trop apprécié cela.</p>
+<p class="amadan">elle est tellement possessive… il a fallu qu’elle vienne la chercher elle-même.</p>
+<p class="amadan">le problème, c’est qu’ici, les règles sont strictes : un qui entre, un qui sort. je sais, je sais, c’est bien injuste. mais ce ne sont pas mes règles.</p>
+<p class="amadan">alors, qui choisis-tu ?</p>
+
+<a href="#">je ne peux pas choisir.</a>
+<a href="#">ma mère. je ne sais même pas si cet enfant existe vraiment.</a>
+<a href="#">ma sœur. je sais que c’est ce qu’elle aurait voulu.</a>
+
+_3
+<p class="amadan">voilà bien le souci. je ne peux pas la faire partir. elle ne quitterait jamais cet endroit sans le bébé — autrement, elle serait déjà revenue vers toi depuis longtemps. je ne suis pas celle qui la retient ici : c’est son choix.</p>
+
+<a href="#">y a-t-il un moyen de la convaincre de partir ?</a>
+<a href="#">très bien, donne-moi ma sœur alors, et promets-moi que tu nous laisseras partir.</a>
+
+_4
+<p class="amadan">vous, les humains, vous pouvez être si…</p>
+<p>elle regarde paresseusement ses ongles et pousse un soupir las.</p>
+<p class="amadan">…exigeants. si tu veux vraiment cela, il y a peut-être un arrangement possible.</p>
+<p class="amadan">je te jure que je les laisserai toutes deux partir, si tu restes. elles ne sauront même pas que tu étais ici. c’est équitable, non ?</p>
+<p class="amadan">la décision t’appartient, après tout. je tiens toujours parole.</p>
+<p>elle tend la main pour sceller le marché.</p>
+
+<a href="#">laisse-les partir.</a>
+<a href="#">puis-je au moins leur dire adieu ?</a>
+<a href="#">je ne peux pas faire ça.</a>
+
+_5
+<p class="amadan">ah, si seulement tu pouvais… vraiment. mais tu sais comment elle est. jamais elle ne te laisserait derrière — et alors, que ferions-nous ?</p>
+<p class="amadan">je ne m’y opposerais pas, pourtant. il y a de la place pour nous quatre.</p>
+
+<a href="#">laisse-les partir.</a>
+<a href="#">je resterai. peut-être qu’on peut y arriver ainsi.</a>
+<a href="#">je prendrai ma sœur ; je sais que c’est ce qu’elle aurait voulu.</a>
+<a href="#">je ne peux pas faire ça.</a>
+
+_mother+aoife
+
+_1
+<p class="mother">c’est bon de te revoir, tu m’as tellement manqué.</p>
+<p>cela fait des années que tu ne l’avais pas vue, mais elle semble inchangée. sauf pour ce petit paquet dans ses bras. est-ce un bébé ?</p>
+
+<a href="#">toi aussi tu m’as manquée. pourquoi m’as-tu laissée ?</a>
+<a href="#">qu’est-ce que c’est ?</a>
+<a href="#">qui est Aoife ?</a>
+<a href="#">il faut qu’on parte, maintenant.</a>
+
+_2
+<p class="mother">je ne l’ai jamais voulu. enfin, je pensais pouvoir revenir. je suis allée chercher ta sœur.</p>
+
+<a href="#">écoute-moi.</a>
+
+_3
+<p class="mother">c’est une longue histoire, mais voici ta sœur, Aoife.</p>
+<p>elle montre le bébé dans ses bras.</p>
+<p class="mother">j’étais censée avoir des jumelles, mais elle n’a pas réussi à passer le voile. je la cherchais, chaque fois que nous venions ici. je voulais juste la ramener à la maison.</p>
+
+<a href="#">j’aurais aimé que tu me le dises. mais nous aurons le temps d’en parler plus tard. pour l’instant, il faut qu’on parte.</a>
+<a href="#">comment sais-tu que c’est vraiment elle ?</a>
+
+_4
+<p>elle sourit, mais une tristesse perce derrière ce sourire.</p>
+<p class="mother">je ne peux pas venir avec toi. j’aimerais, mais c’est un entrant pour un sortant, tu comprends. c’est pour cela que j’ai pu revenir la première fois — je ne pouvais pas la laisser comme ça.</p>
+<p class="mother">mais maintenant, ça ira, vous aurez l’une l’autre.</p>
+<p class="mother">s’il te plaît, prends-la avec toi.</p>
+
+<a href="#">je peux le faire.</a>
+<a href="#">je ne te laisserai pas.</a>
+<a href="#">je ne peux pas faire ça.</a>
+
+_5
+<p class="mother">je ne la laisserai pas.</p>
+<p class="mother">s’il te plaît, prends-la.</p>
+
+<a href="#">d’accord.</a>
+<a href="#">je ne peux pas faire ça.</a>
+
+_6
+<p>elle pose le bébé dans tes bras. tu sens le poids, mais les mains de ta mère ne semblent rien ressentir.</p>
+<p class="mother">écoute-moi, pars et ne te retourne pour rien au monde. quoi que tu voies, quoi que tu entendes. les fées tenteront de te tromper. si tu te retournes, tu la perdras.</p>
+<p class="mother">promets-moi que tu continueras ton chemin.</p>
+<p class="mother">je t’aime.</p>
+
+<a href="#">je promets.</a>
+<a href="#">je t’aime.</a>
+<a href="#">nous reviendrons pour toi.</a>
+
+_motherspirit
+
+_fs1 (alt)
+<p class="motherspirit">tu es revenu pour moi. je t’attendais — qu’est-ce qui a pris autant de temps ?</p>
+<p>ça peut pas être ta mère. tu le vois bien — quoi que ce soit — veut que tu le croies, mais tu peux voir quelque chose frétiller derrière le visage de ta “mère”. peu importe ce que tu espérais trouver, c’est pas ici.</p>
+
+run</a>
+
+_1
+    <p class="motherspirit">tu es revenu pour moi. je t’attendais — qu’est-ce qui a pris autant de temps ?</p>
+    <p>ça fait des années que tu ne l’as pas vue, mais elle n’a pas changé.</p>
+
+    je suis là maintenant. rentrons-nous à la maison.</a>
+    comment as-tu pu me laisser comme ça ?</a>
+
+_2
+ <p>tu lui tends la main, et elle sort du portail</p>
+    dirige-toi vers le pont !</a>
+
+_3
+<p class="motherspirit">c’est une longue histoire, promis je t’expliquerai tout quand on sera sortis de ces bois, d’accord ?</p>
+    t’as raison, rentrons-nous à la maison</a> 
+    tu fais une pause — quelque chose cloche ici</a>
+
+_4
+<p>c’est quoi cette odeur ? c’est pas les bois. quelque chose de sucré, comme des fruits pourris. ça te fait frissonner la peau</p>
+<p>elle te regarde, impatiente. c’est plus que ça — elle te regarde comme si elle avait faim.</p>
+    run</a> 
+
+_NIGHTWOODS
+
+_aoife
+
+_1
+<p>tu tiens le bébé serré contre ta poitrine en marchant à travers la forêt sombre. c’est pas loin maintenant.</p>
+
+    <p>soudain, tu entends ton nom, venant des bois derrière toi. c’est la voix de ta mère.</p>
+    <p>soudain, tu entends de la musique dans les bois derrière toi.</p> (fs; alt)
+
+_pg/pb (add)
+ <p>mais y’a une autre voix, une voix familière</p>
+    <p class="puca">je te jure, cette chose-là n’est pas ta mère.</p>
+    <p>sur le chemin devant toi, y’a le púca du portail</p>
+    <p class="puca">je t’avais dit que je t’aiderais, non ? maintenant faut que tu sortes d’ici</p>
+    <p class="puca">viens avec moi, je connais un chemin plus rapide.</p>
+    
+
+_1choices
+avance plus vite.</a>
+fais demi-tour</a>
+
+_1pg/pb choices (alt)
+
+    prends la main du púca</a>
+    continue à marcher</a>
+    fais demi-tour</a>    
+
+
+_2
+<p>elle t’appelle </p>
+    <p>attends-moi ! je veux pas être seule. s’il te plaît, me laisse pas.</p>
+    <p>elle tend la main vers toi</p>
+    tourne et cours</a>
+    laisse-la t’embrasser</a>
+
+_2fs (alt)
+<p>la créature semble presque humaine, mais pas du tout de la bonne façon.</p>
+    <p class="motherspirit">attends-moi ! je veux pas être seule. s’il te plaît, me laisse pas.</p>
+    <p>elle tend la main vers toi</p>
+   tourne et cours</a>
+   laisse-la t’embrasser</a>
+
+_2pb(alt)
+
+<p>tu prends la main du púca et il te tire avec lui, courant à travers les bois à toute vitesse. finalement, tu peux plus suivre et il t’échappe.</p>
+    <p>quand tu reprends enfin ton souffle, tu vois que tu es <a href="../endings/exit_allstay_pb.html">de retour au portail </a> d’où tu es parti. </p>
+
+_MOTHERWOODS
+
+_1
+<p>tu marches à travers la forêt sombre. c’est pas loin maintenant.</p>
+<p>soudain, tu entends ta mère crier. tu aurais juré qu’elle était juste là il y a un instant, mais cette voix est clairement derrière toi.</p>
+   run</a>
+   fais demi-tour</a>
+
+_1pb/pg (add)
+    <p>mais y’a une autre voix, une voix familière</p>
+    <p class="puca">je te jure, cette chose-là n’est pas ta mère.</p>
+    <p>sur le chemin devant toi, y’a le púca du portail</p>
+    <p class="puca">je t’avais dit que je t’aiderais, non ? maintenant faut que tu sortes d’ici</p>
+    <p class="puca">viens avec moi, je connais un chemin plus rapide.</p>
+
+_alt choices
+    prends la main du púca</a>
+    continue à marcher</a>
+    fais demi-tour</a>
+
+_2
+<p>elle t’appelle</p>
+    <p class="motherspirit">attends-moi ! je veux pas être seule. s’il te plaît, me laisse pas.</p>
+    <p>elle tend la main vers toi</p>
+
+    tourne et cours</a>
+    laisse-la t’embrasser</a>
+
+_2pb
+<p>tu prends la main du púca et il te tire avec lui, courant à travers les bois à toute vitesse. finalement, tu peux plus suivre et il t’échappe.</p>
+    <p>quand tu reprends enfin ton souffle, tu vois que tu es <a href="../endings/exit_allstay_pb.html">de retour au portail </a> d’où tu es parti. </p>
+
+_EXITS
+
+_1allstay_pb
+<h1>piégé</h1>
+    <p>l’amadan tient ta petite sœur, Aoife, et te regarde en souriant.</p>
+    <p>par-dessus son épaule, tu peux voir le púca sourire en coin.</p>
+    <p class="amadan">regarde qui est de retour. on dirait que toute la famille reste finalement.</p>
+    <p>si t’avais juste appris à tenir tes manières, est-ce que ça aurait été <a href="../firstchoice.html">différent ?</a></p>
+    <p> peut-être que tu aurais réussi à rentrer </p><a href="../index.html">à la maison</a></p>
+
+_2allstay
+<h1>une famille étrange</h1>
+    <p> c’est pas ce que tu avais prévu, mais ça pourrait être pire. tu te demandes si c’était toujours censé finir comme ça, ou si ça aurait pu être <a href="../firstchoice.html">différent.</a> </p>
+    <p> arriveras-tu un jour <a href="../index.html">à la maison</a></p>
+
+_3consumed
+<h1>consumé</h1>
+   <p> alors que l’obscurité t’entoure, tu te demandes si c’était toujours censé finir comme ça, ou si ça aurait pu être <a href="../firstchoice.html">différent.</a></p>
+    <p> pourquoi t’es pas juste resté <a href="../index.html">à la maison</a></p>
+
+_4day
+<h1>lâche</h1>
+   <p>tu n’as jamais été le courageux. peut-être qu’un jour tu <a href="../firstchoice.html">réessaieras</a>, au moins tu pourras tenir ta promesse à gran. elle sera contente de te voir quand tu rentreras <a href="../index.html">à la maison</a>.</p>
+    
+_5aoife pg
+<h1>nouveaux départs</h1>
+   <p> le púca te tire à toute vitesse jusqu’à ce que vous sortiez des bois et que le pont soit devant vous.</p>
+   <p> d’une manière ou d’une autre, Aoife a dormi pendant tout ça </p>
+   <p> le púca se dépoussière, enlevant des brindilles de ses longs cheveux</p>
+   <p class="puca"> eh bien, désolé que notre temps ensemble ait été si bref — appelle-moi si tu veux un jour <a href="../firstchoice.html">réessayer</a> </p>
+   <p> avant que tu puisses dire quoi que ce soit, le púca a disparu, te laissant seul avec ton nouveau bébé ? nouveau frère ou sœur ? les deux ?</p>
+   <p> allez Aoife, on rentre <a href="../index.html">à la maison</a> </p>
+
+_6aoife
+<h1>aoife</h1>
+   <p>tu déboules hors des bois, épuisé.</p>
+   <p>tu regardes anxieusement le petit être chaud dans tes bras.</p>
+   <p> d’une manière ou d’une autre, Aoife a dormi pendant tout ça. </p>
+   <p> ensemble, vous commencez <a href="../firstchoice.html">une nouvelle journée</a> 
+<p> allez Aoife, on rentre <a href="../index.html">à la maison</a> </p>
+
+_7pg
+ <h1>une proposition</h1>
+   <p> le púca te tire à toute vitesse jusqu’à ce que vous sortiez des bois et que le pont soit devant vous.</p>
+   <p> le púca se dépoussière, enlevant des brindilles de ses longs cheveux</p>
+   <p class="puca"> eh bien, désolé que notre temps ensemble ait été si bref — appelle-moi si tu veux un jour <a href="../firstchoice.html">réessayer</a> </p>
+   <p> avant que tu puisses dire quoi que ce soit, le púca a disparu, te laissant seul avec tes pensées.</p>
+   <p> peut-être qu’un jour tu <a href="../firstchoice.html">réessaieras</a>, mais pour l’instant il est temps de rentrer <a href="../index.html">à la maison.</a> au moins tu peux tenir ta promesse à gran. elle sera contente de te voir.</p>
+
+_8night
+<h1>les mains vides</h1>
+   <p>tu déboules hors des bois, les mains vides et épuisé. peut-être qu’un jour tu <a href="../firstchoice.html">réessaieras</a>, mais pour l’instant il est temps de rentrer <a href="../index.html">à la maison.</a> au moins tu peux tenir ta promesse à gran. elle sera contente de te voir.</p>
+
+_9sacrifice
+<h1>sacrifice</h1>
+   <p> tu n’as jamais été le plus rapide, ni le plus fort, mais ça, tu peux le faire. tu espères que l’amadan tiendra sa parole. tu te demandes si c’était toujours censé finir comme ça, ou si ça aurait pu être <a href="../firstchoice.html">différent</a></p>
+    <p> je suppose que maintenant c’est <a href="../index.html">à la maison</a> </p>
+
+
+_credits
+<h1> qui a créé Aoife ?</h1>
+        <p> toutes les photos et scans 3D de ce projet ont été créés par le vôtre vraiment </p>\
+        <p> outils utilisés : Polycam, Visual Studio Code, Live Server(Ritwick Dey)</p>
+        <p> merci à Xander pour la voiture</p>
+        <p> Juniper pour ses conseils en codage</p>
+        <p></p>
+        <p></p>
+        <a href="index.html">ramène-moi à la maison</a>
+
+
+
+
+
+
+
+
+
+
+

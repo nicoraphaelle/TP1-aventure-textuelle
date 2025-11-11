@@ -1,0 +1,487 @@
+_index
+<a href="intro.html">cross the bridge</a>
+        <a href="credits.html">pull back the curtain</a>
+
+_intro
+ <p>you came to the island because the veil is thin here - your mother always said it was the perfect place to cross into the other side.</p>
+    <p>she used to bring you here, when you were small. you played in the woods while she built shrines, meditated, and walked the pathes for hours. she always took you back across the bridge before sundown, before the spirits were loose.</p>
+    <p>she never told you exactly what she was looking for, and eventually you grew and tired of the woods. she kept going, staying away for longer and longer stretches until one day, she didn't come back.</p>
+    <p>most of the community thinks she just left, some of them think the spirits of the island consumed her. you don't know what to think, but if you can find her anywhere, it'll be here.</p>
+
+    <a href="firstchoice.html">breathe deep, and enter the woods</a>
+
+_first choice
+you only have a little time to prepare before sundown, where are you going?
+
+_second choice
+<h1>the sun is getting low, </h1>
+    <h1>you can check out one more area before making your way to the gate for sundown</h1>
+    <p>what'll it be?</p>
+
+_choices
+to the water's edge
+to the fire circle
+to the spirit gate
+to the puca's tree
+
+_water description
+it's been years, but everything looks the same. the water laps the shore, the stones sit their silent vigil.
+time doesn't seem to move on this island like it does elsewhere.
+
+_fire description
+you wonder who was the last person to build a fire here, and what happened to them.
+
+_portal description (day)
+    <p>the gate looks ordinary enough, it's not giving away any secrets.</p>
+
+_basics
+remember
+build a shrine
+move on
+
+reach out to the other side (alt portal day)
+
+_remember
+
+_remember out
+come back to the present
+
+_postmemory
+(water) <p>you open your eyes and the past is washed away.</p>
+(fire)   <p>you open your eyes and the past is whisked away. ashes to ashes, dust to dust</p>
+(portal) <p>who is aoife?</p>
+
+_memory (water)
+    <p>you close your eyes and wait for your heartbeat to slow</p>
+    <p>you're fourteen, and bruised</p>
+    <p>your mother is pressing ice to your black eye</p>
+    <p>all this fighting isn't good for you honey</p>
+    <p>it's not my fault they were talking shit</p>
+    <p>maybe they were, people do that.</p>
+    <p>she sighs.</p>
+    <p>i guess i can't stop you. i'm not really one to talk, anyway. when i was your i got into enough trouble that your grandmother used to call me 'hell-cat'. she would call it off the back porch when she wanted me in for dinner.</p>
+    <p>i don't think she expected it to stick, but we kinda got used to it. she shakes out her long hair and shrugs. i'd probably come around if i heard, it even now.</p>
+
+_memory(fire)
+ <p>you close your eyes and wait for your heartbeat to slow</p>
+    <p>your grandmother's rings glint in the firelight. it's barely light out, but you have a long day of travel ahead of you. you watch her work deftly, pouring two cups of tea from the swaying kettle.</p>
+    <p>she passes you a cup, then settles down beside you and puts her worn hand on your shoulder</p>
+    <p class="gran">  now, i know it's fashionable these days to say spirits aren't real, but if you're going out there, there are a few things you should know.</p>
+    <p class="gran"> first, be polite. fey folk aren't all bad, but they can be very prickly and if you don't respect them they will make you regret it. they're a bit like elders that way.</p>
+    <p>*she winks*</p>
+    <p class="gran"> next, keep your promises, and make sure they keep theirs. they love loopholes, so take them at your word but don't believe everything you hear.</p>
+    <p class="gran"> last - and this is an important one, lots of people forget this. never tell them your true name - names are very powerful things and once they have yours, they can slip inside.</p>
+    <p>she sighs and turns to face you,</p>
+    <p class="gran"> and whatever happens, come back. I won't lose anymore children.</p>
+    <p> you hug eachother tight. she turns back to the fire as you slip into the blue dawn.</p>
+
+_memory(portal)
+
+_portal_remember1
+    <p>you close your eyes and wait for your heartbeat to slow</p>
+    <p>you're small again, maybe eight years old. you're perched on a tree limb, looking out</p>
+    <p>your mother is crouched before the gate, whispering something. something tells you you're not supposed to be there, you're not supposed to see this.</p>
+    <p>but you're too curious to stop. you move further out on the branch, trying to catch her words. what secrets would she have to keep from you, anyway?</p>
+    <p>you mother is crying, you didn't see it before,but you do now. shiny streaks cut through the dirt on her cheeks.</p>
+    <p> you still can't quite hear her,</p>
+    <a href="../portal_1/portal_remember2.html">try and get closer</a>
+
+
+_portal_remember2
+    <p>you creep further out of the woods. finally you can make something out </p>
+    <p>...Aoife</p>
+    <p>it's not a name you've heard before</p>
+    <a href="../portal_1/portal_remember3.html">try and get closer</a>
+
+
+_portal_remember3
+    <p>suddenly, the branch cracks beneath you and you're falling. your mother is calling your name.</p>
+    <p>then, nothing.</p>
+    <a href="../portal_1/portal_postmemory1.html">come back to the present</a>
+
+
+_shrine
+
+_shrine (if 1st)
+    <p>you haven't built a shrine in years, not since your mother went missing.</p>
+    <p>it feels weird, but you need all the help you can get.</p>
+_shrine (all)
+    <p>you rummage around the area, gathering supplies, then kneel down with your bundle and get to work.</p>
+    <p>when you've put the last piece in place, it doesn't even look half bad.</p>
+    <p>settling into the earth before it, you repeat a prayer your mother taught you when you were small,</p>
+    <p class="prayer"> you ask your ancestors for luck</p> 
+(fire alt; protection)
+    get up
+
+_postshrine
+you brush your hands off, silently thanking your ancestors for their help
+
+_portal_puca
+    <p>you open your mouth, not sure what to say.</p>
+    <p>before you can find the words, a black cat slips out from behind the portal</p>
+    <p>come here often?</p>
+    <p>this is your first talking cat, then again your aunties told you that the fey could take the shapes of animals</p>
+    <p>not really actually, i'm just here to –</p>
+    <p>the creature cuts you off</p>
+    <p>oh i know why you're here, i mean you look just like her</p>
+    <p>the cat pops up on to its hind legs and soon enough you're looking at a cat man, more of a cat boy, really.  the puca leans on the gate, leering at you. </p>
+    <p> maybe i can do you a favour...</p>
+    <a href="../portal_1/portal_puca_polite.html">as kind as you are, i'm fine on my own.</a>
+    <a href="../portal_1/portal_puca1.html">what kind of favour? </a>
+
+_portal_puca1
+    <p>well it's really a small thing. you see, it's my turn to gather our share of the harvest.</p>
+    <p>i just don't like to get my hands dirty - </p>
+    <p>i mean look at these nails. it simply wouldn't be right</p>
+    <p>but you, you look like you've picked a field before - if you catch my drift</p>
+    <p>all you need to do is follow that path, until you get to the big split tree. then, gather sumac and wildflowers and some of those fluffy sticks - wheat, i think they call it? - and leave them in the hollow for the little ones.</p>
+    <p>i'm sure it wouldn't be any trouble for you</p>
+    <p>is it making eyes at you?</p>
+     <a href="../portal_1/portal_puca_yes.html"> fine, but you owe me one.</a>
+    <a href="../portal_1/portal_puca_rude.html"> i'm not your mother, do your own chores.</a>
+
+_portal_puca_polite
+    <p>well,suit yourself.</p>
+    <p>it shrugs, and swings its body through the gate and vanishes.</p>
+    <a href="../secondchoice/secondchoice_portal.html">shrug, and move on.</a>
+
+_portal_puca_rude
+    <p>the puca straightens up and scowls, clearly offended</p>
+    <p>there's no need to be like that. pardon me for trying to help a stranger.</p>
+    <p>it spits in the dirt, glares in your general direction, turns on its heel and leaves</p>
+    <a href="../secondchoice/secondchoice_pucarude.html">get moving</a>
+
+_portal_puca_yes
+    <p>of course, it'd be my pleasure.</p>
+    <p>as you watch it go, you see the sky darkening.</p>
+    <a href="../secondchoice/secondchoice_pucayes.html">get moving</a>
+
+_pucatree
+
+_pucatree1
+    <p>you make your way down the path that the puca pointed out, walking until you reach a large tree by the water's edge.</p>
+    <p>sure enough, there is a small hollow at about eye level</p>
+    <a href="../puca tree/pucatree2.html">gather the harvest</a>
+
+_pucatree2
+ <p>you take your time gathering asters, wheat stalks and sumac berries</p>
+    <p>when you have enough, you arrange them in the hollow, trying to make a pleasing offering</p>
+    <a href="../sunset/sunset_pucagood.html">walk away, hoping for the best</a>
+
+_sunset
+    <p>the sky turns red above you. it's now or never</p>
+	make your way to the gate
+	leave the woods
+
+_NIGHT
+
+_night portal
+ <p>the gate glows red against the darkening sky. the air inside it writhes and ripples. just under the wind, you can hear faint music.</p>
+
+_choices
+    call out for your mother by name
+    call out to the elder spirit
+
+call out your mother's nickname(alt; wm)
+
+_NIGHTMEETINGS_
+
+_elderspirit
+
+_1
+        <p>the music stops abruptly. long fingers part the air of the gate like a curtain, and out steps a cloaked figure. it clearly means itself to appear as a child, but no human child would have those teeth.</p>
+    <p>the amadan grins</p>
+    <p class="amadan">well, it's nice to see the whole family back together, but I'm afraid you'll have to choose someone to stay behind. </p>
+
+
+   what do you mean, the whole family?</a>
+   i'm here for my mother</a>
+   i'm not leaving anyone behind.</a>
+
+_2
+  <p class="amadan">the amadan puts widens her eyes and lets out a dramatic gasp </p>
+    <p class="amadan">i can't believe she never told you! well i suppose she didn't think you could be trusted ...</p>
+    <p class="amadan">i could tell you, but it's really not my place</p>
+    <p class="amadan"> okay fine, fine! i'll be generous. i'm very magnanimous you know.</p>
+    <p class="amadan">you had a twin sister - but she never made it past the veil - if you catch my drift, poor thing.</p>
+    <p class="amadan">now, I was perfectly happy to take care of her, but your mother didn't much like that</p>
+    <p class="amadan">she's just soooo controlling. she just had to come and get her</p>
+    <p class="amadan">the thing is, we have pretty strict rules here: it's one in one out. i know, i know, very unfair. but hey i don't make the rules</p>
+    <p class="amadan">so, who will it be?</p>
+   
+    i can't choose</a>
+    my mom, i don't even know if that child is real.</a>
+    my sister, i know it's what she would have wanted.</a>
+
+_3
+    <p class="amadan">now, here's the trouble with that. I can't make her leave. she wouldn't leave without that baby - or else she would have come back to you years ago. i'm not the one keeping her here - it's what she chose.</p>
+
+   is there any way you can get her to leave?</a>
+   fine, give my sister then, and give me your word you'll let us go.</a>
+
+_4
+
+<p class="amadan">you humans can be quite...</p>
+    <p> she looks at her nails lazily, and sighs</p> 
+    <p class="amadan">...demanding. if you really want that, there is something we could arrange</p>
+    <p class="amadan">i swear i'll let them both go, if you stay. they'll never even know you were here. that's fair - isn't it?</p>
+    <p class="amadan">it's up to you, anyway. i'm good to my word </p>
+    <p> she holds out a hand to shake</p>
+
+    let them go</a>
+    can i at least say goodbye?</a>
+    i can't do this.</a>
+
+_5
+
+<p class="amadan">i wish you could - i really do, but you know how she is. there's no way she'd leave you behind - and then where would we be?</p>
+    <p class="amadan">now i wouldn't mind that really, there's room for all four of us.</p>
+
+    let them go</a>
+    you size the creature up. maybe, just maybe you can make this work. i'll stay.</a>
+    i'll take my sister, i know it's what she would have wanted.</a>
+    i can't do this.</a>
+
+_mother+aoife
+
+_1
+<p>it's good to see you, i missed you so much.</p>
+    <p>it's been years since you saw her, but she looks unchanged. except for that bundle in her arms. is that a baby?</p>
+
+    i missed you too. why did you leave me?</a>
+    what is that?</a>
+    who is aoife?</a>
+    we have to leave, now.</a>
+
+_2
+<p> i never meant to. well, i thought i could come back. i went to get your sister.</p>
+
+    listen</a>
+
+_3
+ <p>it's a long story, but this is your sister, Aoife.</p>
+    <p>she gestures to the baby in her arms.</p>
+    <p>i was supposed to have twins, but she didn't make it out. i was looking for her, every time we came here. i just wanted to bring her home.</p>
+
+    i wish you told me. but we'll have time to talk about it later. right now we have to leave.</a>
+    how do even you know it's really her?</a>
+
+_4
+<p>she smiles, but there's sadness behind it</p>
+    <p>i can't come with you. i wish i could. it's one in one out, you see. that's why i could come back the first time - i just couldn't leave her like this. </p>
+    <p>but it'll be okay now, you'll have eachother.</p>
+    <p>please, take her with you.</p>
+
+    i can do this.</a>
+    i'm not leaving you</a>
+    i can't do this</a>
+
+_5
+<p>i'm not leaving her</p>
+    <p>please, take her.</p>
+
+    fine.</a>
+    i can't do this</a>
+
+_6
+<h1></h1>
+    <p>she puts the baby in your arms. you can feel the weight, but your mother's hands don't feel like anything.</p>
+    <p>listen to me, leave and don't turn back for anything. no matter what you see, no matter what you hear. the fey will try to trick you. if you turn back, you'll lose her.</p>
+    <p>promise me, you'll just keep going</p>
+    <p>i love you.</p>
+
+    i promise.</a>
+    i love you.</a>
+    we'll come back for you.</a>
+
+_motherspirit
+
+_fs1 (alt)
+<p class="mother">you came back for me. i was waiting for you - what took so long?</p>
+    <p>this can't be your mother. you can see it - whatever it is - wants you to believe that, but you can see something twitching behind your 'mother's face. whatever you were hoping to find, it's not here.</p>
+
+run</a>
+
+_1
+    <p class="mother">you came back for me. i was waiting for you - what took so long?</p>
+    <p>it's been years since you saw her, but she looks unchanged.</p>
+
+    i'm here now. let's go home.</a>
+    how could you just leave me like that?</a>
+
+_2
+ <p>you offer her your hand, and she steps out of the portal</p>
+    head for the bridge</a>
+
+_3
+<p class="mother">it's a long story, i promise i'll explain everthing when we're out of these woods, okay?</p>
+    you're right, let's go home</a> 
+    you pause - something just doesn't feel right here</a>
+
+_4
+<p>what's that smell? it's not the woods. something sweet, like rotting fruit. it makes your skin crawl</p>
+    <p>she's looking at you, impatiently. it's more than that - she's looking at you like she's hungry.</p>
+    run</a> 
+
+_NIGHTWOODS
+
+_aoife
+
+_1
+<p>you hold the baby tight to your chest as you walk through the dark forest. it isn't far now.</p>
+
+    <p>suddenly, you hear your name, from the woods behind you. it's your mother's voice.</p>
+    <p>suddenly, you hear music in the woods behind you.</p> (fs; alt)
+
+_pg/pb (add)
+ <p>but there's another voice, a familiar voice</p>
+    <p class="puca">i promise you, that thing is not your mother.</p>
+    <p>in the path in front of you is the puca from the gate</p>
+    <p class="puca">i said i would help you, didn't i? now you need to get out of here</p>
+    <p class="puca">come with me, i know a faster way.</p>
+    
+
+_1choices
+walk faster.</a>
+turn around</a>
+
+_1pg/pb choices (alt)
+
+    take the puca's hand</a>
+    keep walking</a>
+    turn around</a>    
+
+
+_2
+<p>she's calling to you </p>
+    <p>wait for me! i don't want to be alone. please, don't leave me.</p>
+    <p>she reaches for you</p>
+    turn and run</a>
+    let her embrace you</a>
+
+_2fs (alt)
+<p>the creature looks almost human, but not in any of the right ways.</p>
+    <p class="motherspirit">wait for me! i don't want to be alone. please, don't leave me.</p>
+    <p>it reaches for you</p>
+   turn and run</a>
+   let it embrace you</a>
+
+_2pb(alt)
+
+<p>you take the puca's hand and they pull you along, running through the woods at a break-neck pace. finally, you can't keep up and they slip from your grasp.</p>
+    <p>when you finally catch your breath, you see that you're <a href="../endings/exit_allstay_pb.html">back at the gate </a> where you started. </p>
+
+_ms
+
+_1
+<p>you walk through the dark forest. it isn't far now.</p>
+    <p>suddenly, you hear your mother cry out. you could have sworn she was right there a moment ago, but this voice is clearly behind you.</p>
+   run</a>
+   turn back</a>
+
+_1pb/pg (add)
+    <p>but there's another voice, a familiar voice</p>
+    <p class="puca">i promise you, that thing is not your mother.</p>
+    <p>in the path in front of you is the puca from the gate</p>
+    <p class="puca">i said i would help you, didn't i? now you need to get out of here</p>
+    <p class="puca">come with me, i know a faster way.</p>
+
+_alt choices
+    take the puca's hand</a>
+    keep walking</a>
+    turn around</a>
+
+_2
+<p>she's calling to you</p>
+    <p class="motherspirit">wait for me! i don't want to be alone. please, don't leave me.</p>
+    <p>she reaches for you</p>
+
+    turn and run</a>
+    let her embrace you</a>
+
+_2pb
+<p>you take the puca's hand and they pull you along, running through the woods at a break-neck pace. finally, you can't keep up and they slip from your grasp.</p>
+    <p>when you finally catch your breath, you see that you're <a href="../endings/exit_allstay_pb.html">back at the gate </a> where you started. </p>
+
+_EXITS
+
+_1allstay_pb
+<h1>tricked</h1>
+    <p>the amadan is holding your baby sister, Aoife, and grinning at you.</p>
+    <p>over their shoulder, you can see the puca smirking.</p>
+    <p class="amadan">look who's back. i guess the whole family is staying after all.</p>
+    <p> if you'd just learned to mind your manners, would things have been <a href="../firstchoice.html">different?</a></p>
+    <p> maybe you would have made it </p><a href="../index.html">home</a></p>
+
+_2allstay
+<h1>a strange family</h1>
+    <p> this isn't what you planned, but things could be worse.you wonder if this was always how it was going to end, or if things could have been <a href="../firstchoice.html">different.</a> </p>
+    <p> will you ever make it <a href="../index.html">home</a></p>
+
+_3consumed
+<h1>consumed</h1>
+   <p> as the dark closes around you, you wonder if this was always how it was going to end, or if things could have been <a href="../firstchoice.html">different.</a></p>
+    <p> why didn't you just stay <a href="../index.html">home</a></p>
+
+_4day
+<h1>coward</h1>
+   <p>you never were the brave one. maybe some day you'll <a href="../firstchoice.html">try again</a>, at least you can keep your promise to gran. she'll be happy to see you when you get <a href="../index.html">home</a>.</p>
+    
+_5aoife pg
+<h1>new beginnings</h1>
+   <p> the puca pulls you along at a break-neck place until suddenly you're out of the woods and the bridge is before you.</p>
+   <p> somehow, aoife slept through the whole thing </p>
+   <p> the puca dusts itself off, pulling twigs from it's long hair</p>
+   <p class="puca"> well, i'm sorry our time together was so brief - give me a call if you ever want to <a href="../firstchoice.html">try again</a> </p>
+   <p> before you can say anything, the puca is gone, leaving you alone with your new baby? new sibling? both?</p>
+   <p> come on Aoife, let's go <a href="../index.html">home</a> </p>
+
+_6aoife
+<h1>aoife</h1>
+   <p>you crash out of the woods, exhausted.</p>
+   <p>you look down anxiously at the warm buddle in your arms.</p>
+   <p> somehow, aoife slept through the whole thing. </p>
+   <p> together, you start <a href="../firstchoice.html">a new day</a> 
+<p> come on Aoife, let's go <a href="../index.html">home</a> </p>
+
+_7pg
+ <h1>a proposition</h1>
+   <p> the puca pulls you along at a break-neck place until suddenly you're out of the woods and the bridge is before you.</p>
+   <p> the puca dusts itself off, pulling twigs from it's long hair</p>
+   <p class="puca"> well, i'm sorry our time together was so brief - give me a call if you ever want to <a href="../firstchoice.html">try again</a> </p>
+   <p> before you can say anything, the puca is gone, leaving you alone with your thoughts.</p>
+   <p> maybe some day you'll <a href="../firstchoice.html">try again</a>, but right now it's time to go <a href="../index.html">home.</a>at least you can keep your promise to gran. she'll be happy to see you.</p>
+
+_8night
+<h1>empty-handed</h1>
+   <p>you crash out of the woods, empty-handed and exhausted. maybe some day you'll <a href="../firstchoice.html">try again</a>, but right now it's time to go <a href="../index.html">home.</a>at least you can keep your promise to gran. she'll be happy to see you.</p>
+
+_9sacrifice
+<h1>sacrifice</h1>
+   <p> you never were the fastest, or the strongest, but this you can do. you hope the adaman is good to his word. you wonder if this was always how it was going to end, or if things could have been <a href="../firstchoice.html">different</a></p>
+    <p> i guess now this is <a href="../index.html">home</a> </p>
+
+
+_credits
+<h1> who made aoife?</h1>
+        <p> all the photos and 3d scans in this project were created by yours truly </p>\
+        <p> tools used: Polycam, Visual Studio Code, Live Server(Ritwick Dey)</p>
+        <p> thanks to Xander for the car</p>
+        <p> Juniper for her coding advice</p>
+        <p></p>
+        <p></p>
+        <a href="index.html">take me home</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
